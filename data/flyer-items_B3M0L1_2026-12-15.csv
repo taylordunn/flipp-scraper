@@ -1,0 +1,114 @@
+merchant,flyer_id,name,price,valid_from,valid_to
+Giant Tiger,8274416,227 g whole white mushrooms,1.44,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Apple Valley Foods pie,4.47,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Gay Lea salted butter,4.87,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Iceberg lettuce,1.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,E.D.SMITH pie filling,4.47,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Lay's potato chips,2.66,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Summer fresh dips,2.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Philadelphia cream cheese,3.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,celery,1.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,green onions,1.44,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,2 lb bagged yellow onions,0.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Ferrero Rocher chocolates,7.77,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Gold Label Smoke House boneless ham,9.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Chapman's ice cream,3.47,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,340 g cranberries,1.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Club House Gravy Mix,0.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Dare Breaktime cookies,0.99,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Country Harvest bread,3.0,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Aqua Gems shrimp ring,8.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Timothy's coffee pods,14.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Club House gravy mix,0.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,2 lb bagged carrots,0.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Taylor Farms Coleslaw,1.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Watson Ridge frozen chicken wings,5.0,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Reser's deli salads,2.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Nutella hazelnut spread,4.47,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Giant Tiger,8274416,Roman frozen entrees,6.97,2026-12-16T00:00:00-05:00,2026-12-22T23:59:59-05:00
+Costco,8281403,"Sensible Portions Garden Veggie Straws, 475 g",6.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Wild Alaska Whole Cooked Red Sea Cucumber, 2 × 1.36 kg (6 lb.)",239.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Savanna Orchards Honey Roasted Nut Mix, 850 g",17.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Tim Hortons Single-serve K-Cup Pods, 80-count",42.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Budweiser Zero Non-alcoholic Beer, 30 × 355 mL",31.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Lavazza Oro Whole Bean Coffee, 1 kg",27.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Tide Ultra Concentrated Liquid Laundry Detergent Original Scent, 146 loads",28.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Wrigley's 5 Mint Gum, Variety Pack, 15 × 15 Sticks",19.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Crunchmaster Perfect Pairings Cracker Collection, 4 × 142 g",17.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Ponte Reale Donna Christina Buffalo Mozzarella 125 g (4.4 oz) × 12 pack,99.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Teja Global Premium Seafood Mixed pack, 2.83 kg (6.25 lb)",219.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Java Club 100% Colombian Whole Bean Arabica Coffee, 2 x 1.36 kg",62.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Windex Original Glass Cleaner, 5 L + 950 mL",17.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Fully Cooked Confit Duck Legs 140 g (4.9 oz) x 24 legs,239.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Poppi Classic Faves Soda Variety Pack, 355 mL 18-pack",26.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Ardent Mills Gluten Free Flour All Purpose Flour, 10 kg",62.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Universal Bakery Organic Aussie Bites, 32-count",15.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Chocxo Milk Chocolate Cookie Butter Cups, 420 g",17.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Carnation Simply Hot Chocolate, 1.9 kg",17.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,SANPELLEGRINO Carbonated Mineral Water 24 × 500 mL,28.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Caffè Borbone Espresso Intenso Whole Coffee Beans, 2 × 1 kg",49.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Nicorette Mint Gum 4 mg, 2 x 210 pieces",79.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Rognoni Formaggi - French Raclette Cheese Whole Wheel, 4.98 kg",189.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Just Real Spuds Mashed Potatoes, 1 kg",16.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Nonni's Gingerbread Biscotti Bites, 794 g",16.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Alcan Classic Plus Aluminum Foil Wrap, 3-pack",18.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Ocean Spray Craisins Whole & Juicy Dried Cranberries, 1.8 kg",14.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,La Prudencia Assorted Spanish Meat Pack 100 g (3.5 oz) × 10 pack,129.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Sonoma Creamery Tomato Basil Pizza Crisps, 269 g",14.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Gillette Venus Ultra Smooth Sensitive Razor + 11 Cartridges,34.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Scotties Premium Facial Tissue, 21-pack",29.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Rodelle Gourmet Baking Cocoa, 700 g",20.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Bounty Plus Paper Towel, 12 x 91 Sheets",33.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Charmin Ultra Soft Toilet Paper Jumbo Roll, 30 × 185 Sheets",32.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Ritz Original Crackers, 1.74 kg",13.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Nicorette Mint Gum 2 mg, 2 x 210 pieces",79.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Maison Perrier Carbonated Natural Spring Water Sleek Cans, 330 mL 24-pack",21.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Godiva Assorted Chocolates Creations, 320 g",20.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Yupik Pumpkin Seeds, 2 kg",17.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Finish Quantum Everyday Dishwasher Detergent, 176 Tablets",30.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"The Rice Stuff Box Rice Variety Pack, 18 × 75 g",49.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Brookside Dark Chocolate, Assorted Flavours, 40 × 20 g",16.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Nescafé Rich Instant Coffee, 475 g",15.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Febreze Air Refresher, Variety Pack, 4-count",13.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Hi-Chew Candy, Variety Pack, 850 g",14.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Vintner's Craft Pinot Grigio Chardonnay Style Craft Winemaking Kit, 2 × 6 L",103.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Toblerone Milk Chocolate with Honey & Almond Nougat, 750 g",19.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Vileda EasyWring Power Spin Mop and Bucket System,45.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Alcan All-purpose Cooking Pans Pack of 30,15.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Moulin Rouge Saffron, 10 × 1 g",28.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Caffé Borbone Crema Classica Nespresso Compatible Pods, 100 count",23.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Forest for Climate Dinner Plate, 180-pack",24.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Truffettes de France Original & Milk Truffles, 6 × 200 g",34.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Nestlé After Eight Dark Mint Thins, 5 × 200 g",20.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Ahi Tuna Steaks 4.54 kg (10 lb),199.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Gain Liquid Laundry Detergent , 4.82 L",23.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Cove Soda Zero Sugar Variety Pack, 355 mL, 24-pack",31.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,DOM Reserve Escargots with Garlic Butter 85 g (3 oz) x 12 pack,99.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Suave 2-ply Jumbo Bath Tissue, 9 cm × 213 m, 8-pack",25.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Ocean's Smoked Oysters, 8 x 85 g",14.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Schwartz Brothers Bakery Organic Everything Bagel Chips, 425 g",10.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Dr Pepper Zero, 355 mL 32-pack",21.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Mountain Dew Variety Pack, 355 mL 32-pack",21.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Fever-Tree Ginger Beer, 250 mL, 24-pack",28.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Snowman Cookie Jar with chocolate chip cookies, 600 g",19.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Cascade Power Clean Shine Boost, 115-count",23.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Lindt Lindor Assorted Chocolates Cornet, 900 g",28.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Smeralda Mullet Bottarga Whole 100 g (3.5 oz) x 4 pack,129.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Starbucks Holiday Blend K-Cup, 54-count",39.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,Aysen Coho Salmon Portions 4.54 kg (10 lb),199.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Tide PODS with Downy, Liquid Laundry Detergent Pacs, April Fresh, 104-count",32.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Twinings Earl Grey Tea, 144-count",12.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Merci Assorted Chocolates, 675 g",18.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Mid-Day Squares Peanut Butta & Cookie Dough Bar Variety Pack, 48 × 33 g",79.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Munchies Original Snack Mix, 1.1 kg",8.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Pulp & Press 3-day Premium Organic Cold-Pressed Juice Cleanse, 21 bottles",119.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Wolfe Creamed Raw Organic Honey, 1 kg",12.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Lindt Classic Pralines, 407 g",22.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Brookside Dark Chocolate Açai & Blueberry Flavours, 850 g",12.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Finish Quantum Ultimate+ Dishwasher Detergent, 96 Tablets",23.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Finish Rinse Aid Quantum Ultra Jet-Dry, 374 washes",18.49,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Dom Seafood Bundle, 5.1 kg",199.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Downy Light Ocean Mist Scent Booster Beads, 1.13 kg",24.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Chocmod's Truffettes à la Française Chocolate Truffles, 2 × 1 kg",23.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Tide Bounce Select A Size Dryer Sheets, 400-count",15.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
+Costco,8281403,"Fever-Tree Tonic, 250 mL 24-pack",28.99,2026-12-14T00:00:00-05:00,2026-12-20T23:59:59-05:00
